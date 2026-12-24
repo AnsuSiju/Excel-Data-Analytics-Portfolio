@@ -50,3 +50,7 @@ Potential duplicates and other suspicious records were retained in the source da
 ## Additional Portfolio
 
 [Oracle SQL E-commerce Analytics Project](https://github.com/AnsuSiju/Ecommerce-SQL-Portfolio)
+## Project Files
+
+- [Project 1 — Retail Sales & Profitability](Retail_Sales_Analyst_Portfolio_Final.xlsx)
+- [Project 2 — E-commerce Sales & Data Quality](Ecommerce_Excel_Project_02_Portfolio_Final.xlsx)
